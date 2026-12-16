@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Radius three is the smallest in scope and is attained.",
+      "clause": "radius",
+      "conclusion": "The conclusion is claimed for every such radius.",
+      "definitions": "The radius is the number of errors corrected.",
+      "dependencies": "Uses the order on the natural numbers.",
+      "hypotheses": "Radii one and two are outside this row.",
+      "nonvacuity": "The binary Golay code has radius three.",
+      "quantifiers": "Universal over radii strictly above two.",
+      "scope_and_credit": "The printed sentence says for any t greater than two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Two-word repetition codes are perfect at every radius and are excluded as trivial.",
+      "clause": "code",
+      "conclusion": "Its parameters are forced to be the binary Golay ones.",
+      "definitions": "Perfection and nontriviality as fixed in this inventory.",
+      "dependencies": "Uses the shared perfection and nontriviality predicates.",
+      "hypotheses": "The code is nontrivial and perfect at that radius.",
+      "nonvacuity": "The binary Golay code satisfies both hypotheses.",
+      "quantifiers": "Universal over alphabet sizes, lengths and codes.",
+      "scope_and_credit": "The printed sentence speaks of perfect t-error-correcting codes.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The printed literal exclusion would also deny this one case.",
+      "clause": "exception",
+      "conclusion": "No other parameters are possible above radius two.",
+      "definitions": "Two symbols, length twenty-three, radius three, four thousand ninety-six words.",
+      "dependencies": "Uses equality of natural numbers and finite cardinality.",
+      "hypotheses": "These follow from the hypotheses of the row.",
+      "nonvacuity": "The parameters are realized by the Golay row.",
+      "quantifiers": "A conjunction fixing all four parameters.",
+      "scope_and_credit": "The printed word new carries this qualification, credited to Hong and Best.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "260f76234c2334e52f3fa9535ebe9b5e580559db032c67f50190223ac2516989",
+  "repository": "lean4human/L4H-20261216-110758-B9E2-PerfectCodesAboveRadiusTwoHaveBinaryGolayParameters",
+  "reviewer_operation": "site-review-MeD-Gq6fK4golhG_qZd9jyN7cDWINUxyNCU2OS4BepY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The printed sentence says that there are no perfect codes above radius two over any finite alphabet, which establishes that two is the largest number of errors a new perfect code could correct. Taken literally the first clause is refuted by the binary Golay code, as the previous row records, and the target carries the reading the printed word new supplies: above radius two the only nontrivial parameters are those of the binary Golay code.",
+  "source_digest": "78aa5576f0549eca62102d824d06e6f4d3e54aaabb1bc7b23eca488eff12cff6",
+  "target_id": "proposition"
+}
