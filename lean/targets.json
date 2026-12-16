@@ -12,23 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "f0ec743c797483a562529a068f91a18192cc730ee0c2c237c8ccffe0a8a1df9e",
-      "source": {
-        "revision": "7f24c91a740fa966bbb26640a02a8e38a1ff9e8e",
-        "path": "README.md",
-        "sha256": "78aa5576f0549eca62102d824d06e6f4d3e54aaabb1bc7b23eca488eff12cff6",
-        "authors": [
-          "M. R. Best",
-          "Y. Hong",
-          "H. F. H. Reuvers",
-          "Aimo Tietäväinen",
-          "V. K. Leontiev",
-          "V. A. Zinoviev"
-        ],
-        "locator": "Open Problem Garden, node 37196, Discussion, exclusion of new codes above two",
-        "prior_credit": "The Garden invokes Hong and Best for the exclusion of new codes. Bennett also credits Reuvers in the non-prime-power case and records the prime-power classification."
-      },
       "reading": {
         "en": {
           "statement": "Every nontrivial perfect radius-$t$ code over $q$ symbols with $t>2$ has $q=2$, length $23$, radius $3$ and size $2^{12}$.",
@@ -40,7 +23,48 @@
           "title": "半径大于二的非平凡完美码只有一组参数",
           "value": "保留二元 Golay 参数使两段文字相容。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The smallest radius considered is three and the binary exception is retained.",
+        "correspondence": {
+          "conclusion": "Keeping the binary Golay parameters reconciles the two paragraphs.",
+          "correspondence": "This is the qualification indicated by the word new. Non-prime-power alphabets are ruled out for every radius above two. For prime powers the only parameters left give the binary Golay code. Existence and equivalence at those parameters are separate.",
+          "definitions": "Word37196 is a function space on n coordinates. Finset membership allows arbitrary codes. The unique-existence quantifier tests one covering center for each received word.",
+          "hypotheses": "Words are length-n vectors over q symbols. Perfection at radius t means every word has exactly one codeword within Hamming distance t. Nontrivial codes have more than two words and are proper subsets of the word space.",
+          "reviewer": "site-review-MeD-Gq6fK4golhG_qZd9jyN7cDWINUxyNCU2OS4BepY",
+          "scope": "This is the qualification indicated by the word new. Non-prime-power alphabets are ruled out for every radius above two. For prime powers the only parameters left give the binary Golay code. Existence and equivalence at those parameters are separate.",
+          "source_statement": "Every nontrivial perfect radius-$t$ code over $q$ symbols with $t>2$ has $q=2$, length $23$, radius $3$ and size $2^{12}$."
+        },
+        "dependencies": "Mathlib Hamming distance, finite types and finite sets.",
+        "domains": "Words are length-n vectors over q symbols. Perfection at radius t means every word has exactly one codeword within Hamming distance t. Nontrivial codes have more than two words and are proper subsets of the word space.",
+        "evidence": {
+          "audit_sha256": "2058d10a6dfe8e15410564aee24d3e3bf50106bffa329d24f0bd821eaf290a8d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "260f76234c2334e52f3fa9535ebe9b5e580559db032c67f50190223ac2516989"
+        },
+        "nonvacuity": "The binary Golay code realizes the conclusion.",
+        "preparer": "site-publication-7f24c91a740fa966bbb26640a02a8e38a1ff9e8e",
+        "reviewer": "site-review-MeD-Gq6fK4golhG_qZd9jyN7cDWINUxyNCU2OS4BepY",
+        "source_sha256": "78aa5576f0549eca62102d824d06e6f4d3e54aaabb1bc7b23eca488eff12cff6",
+        "target_digest": "f0ec743c797483a562529a068f91a18192cc730ee0c2c237c8ccffe0a8a1df9e"
+      },
+      "source": {
+        "authors": [
+          "M. R. Best",
+          "Y. Hong",
+          "H. F. H. Reuvers",
+          "Aimo Tietäväinen",
+          "V. K. Leontiev",
+          "V. A. Zinoviev"
+        ],
+        "locator": "Open Problem Garden, node 37196, Discussion, exclusion of new codes above two",
+        "path": "README.md",
+        "prior_credit": "The Garden invokes Hong and Best for the exclusion of new codes. Bennett also credits Reuvers in the non-prime-power case and records the prime-power classification.",
+        "revision": "7f24c91a740fa966bbb26640a02a8e38a1ff9e8e",
+        "sha256": "78aa5576f0549eca62102d824d06e6f4d3e54aaabb1bc7b23eca488eff12cff6"
+      },
+      "state": "ready",
+      "target_digest": "f0ec743c797483a562529a068f91a18192cc730ee0c2c237c8ccffe0a8a1df9e"
     }
   }
 }
